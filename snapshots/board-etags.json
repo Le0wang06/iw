@@ -4,7 +4,7 @@
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
-    "etag": "\"4be30c5a351accdb8d5192c191fab90c758f1e584fd70c61bf36ee13a34308e0\"",
+    "etag": "\"7d0c857e4e62cceb285662393f83495445edb6b1cc0ac1ef5b6d613d6e7015dd\"",
     "url": "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/data/internships.json"
   },
   "aprameyak": {
@@ -20,7 +20,7 @@
     "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md"
   },
   "offseason": {
-    "etag": "\"c7f03997aca3bcd83f9ac58c17530ed38901892397e7daffdae5ba3f1cdd2c14\"",
+    "etag": "\"03d0f29c08dc434ec1b0e858d3f6de4fb213a3456cd984dfb3db199a3aeb5309\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README-Off-Season.md"
   },
   "speedy_ai": {
