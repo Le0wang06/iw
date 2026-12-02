@@ -1,10 +1,10 @@
 {
   "ambicuity": {
-    "etag": "W/\"6b104c3f-1005200\"",
+    "etag": "W/\"6b104c41-1005200\"",
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
-    "etag": "\"c9c955c15498657913bb900a2d89da3b0f174e8f7ffcbea1c7ae381bb230d34a\"",
+    "etag": "\"d032a3bdb121c828487d49b3f362fd84e1dee06bae3b904571debd4ff84f8da1\"",
     "url": "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/data/internships.json"
   },
   "aprameyak": {
@@ -16,11 +16,11 @@
     "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
   },
   "newgrad": {
-    "etag": "\"d9be3074a029bb9e7eabd891c69602ff12b491b05301deb80da477704afd776d\"",
+    "etag": "\"6fe2a738eb19999fe99ecb5693e9f102cc4e336a21bac139bb13a2512b162bb4\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md"
   },
   "offseason": {
-    "etag": "\"84d42fdade8a00581d39a4a6532135b16388309015c8589ce648a38f461a1155\"",
+    "etag": "\"79f01f622bbd2b179223766c00a205493f071f4e1da1d8582f3244b729abe109\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README-Off-Season.md"
   },
   "speedy_ai": {
@@ -40,15 +40,15 @@
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "summer": {
-    "etag": "\"19c705dcc0090b141442084c299ce9b3c6dc3cd294a93193d7615b0ba59a87eb\"",
+    "etag": "\"74c94dc1cc975f2524c16ba2ba727f7434137623f454fffa0f4376b47f0a1145\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
   },
   "vansh": {
-    "etag": "\"b0607a2378bc6ab8beafd95b5aeb0af149fafefa4aa2f2ab66ee619969ee7e1a\"",
+    "etag": "\"c3d58d41a51259d60b3d30d086080f0a6a1e12ae0d307b47dd54f57ecf4b73bc\"",
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md"
   },
   "vansh_ng": {
-    "etag": "\"10f0e46ba6b504b99de590bb11b742b19f084eadee1428d1adfac129f9cb9048\"",
+    "etag": "\"7df2a6876f93926d5b451d0d23cf06e45ed6840cf53e5decc50676ccb3acd34b\"",
     "url": "https://raw.githubusercontent.com/vanshb03/New-Grad-2027/dev/README.md"
   },
   "vansh_off": {
