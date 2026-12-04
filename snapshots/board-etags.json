@@ -1,6 +1,6 @@
 {
   "ambicuity": {
-    "etag": "W/\"6b11ba7b-11514c5\"",
+    "etag": "W/\"6b11ba7c-11514c5\"",
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
@@ -16,7 +16,7 @@
     "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
   },
   "newgrad": {
-    "etag": "\"bd5c886180f4264ddfc1fb836b6634026fd7468b285d646c74d1bbe162172b42\"",
+    "etag": "\"16c805d57d5b43314f58cb6940fc8108ec4fa0e0d25297880fd04aef39d5ee08\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md"
   },
   "offseason": {
