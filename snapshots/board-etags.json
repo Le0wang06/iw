@@ -1,6 +1,6 @@
 {
   "ambicuity": {
-    "etag": "W/\"6b145f9f-fe4f3e\"",
+    "etag": "W/\"6b145fa0-fe4f3e\"",
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
@@ -32,7 +32,7 @@
     "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "speedy_swe": {
-    "etag": "\"04ed3abcc0620bbd8cd3a923a1a116820455e5e643a34ee3f188f282c4830f8d\"",
+    "etag": "\"ed32ef2662e4b68766275d7fbbf5d6572999611c2650005467b098255de90c17\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md"
   },
   "speedy_swe_ng": {
