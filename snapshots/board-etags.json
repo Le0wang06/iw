@@ -1,6 +1,6 @@
 {
   "ambicuity": {
-    "etag": "W/\"6b1987ba-1020671\"",
+    "etag": "W/\"6b1987bd-1020671\"",
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
@@ -12,7 +12,7 @@
     "url": "https://raw.githubusercontent.com/aprameyak/2027-tech-jobs/main/README.md"
   },
   "cvrve_ng": {
-    "etag": "\"7308dd672dca8061d2992fc7f037b98f1eb041d4375f2730a52e8da2e1185687\"",
+    "etag": "\"9d5eb063f820fd5bc0519d7ac0e9bed18410015a664c492babd4fb9c01f5edbd\"",
     "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
   },
   "newgrad": {
@@ -44,11 +44,11 @@
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
   },
   "vansh": {
-    "etag": "\"b9067129dc07a71019f626cdc531018e0eed9d237052fb62389c3d0487c5ab7d\"",
+    "etag": "\"7d04528249f9f18f7f619c5904c4ff2b8cf862e52966ec026bc2895c0ab6cded\"",
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md"
   },
   "vansh_ng": {
-    "etag": "\"7308dd672dca8061d2992fc7f037b98f1eb041d4375f2730a52e8da2e1185687\"",
+    "etag": "\"9d5eb063f820fd5bc0519d7ac0e9bed18410015a664c492babd4fb9c01f5edbd\"",
     "url": "https://raw.githubusercontent.com/vanshb03/New-Grad-2027/dev/README.md"
   },
   "vansh_off": {
