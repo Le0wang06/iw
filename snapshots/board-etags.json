@@ -4,7 +4,7 @@
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
-    "etag": "\"776e4367a502d641fac55ceced7200902671f05f2c4a26820d861182a815b1ff\"",
+    "etag": "\"7e59436765960808bfe37f5f967a0cea5a4b70fb042bcd4db3069082aebb1296\"",
     "url": "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/data/internships.json"
   },
   "aprameyak": {
@@ -24,7 +24,7 @@
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README-Off-Season.md"
   },
   "speedy_ai": {
-    "etag": "\"296cca37ba149a44f1fb4de3198a1bbe5e9691516b8aca038f159b6359ea661c\"",
+    "etag": "\"b9beb8c2f82675f631bd42421869ef0891f7de6020781029e4d2047eaed0cca1\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/README.md"
   },
   "speedy_ai_ng": {
@@ -36,7 +36,7 @@
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md"
   },
   "speedy_swe_ng": {
-    "etag": "\"9ec5c18f6915907aa6a112d918e0974cfeed44580f1acdf4b17f35f737497ca1\"",
+    "etag": "\"65631f61737059cc0e7697bcbf58a29b61224090794cc3254c5c967ca931a254\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "summer": {
@@ -44,7 +44,7 @@
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
   },
   "vansh": {
-    "etag": "\"e08c58e0335116c9151b39207a34d3ea023d489e97b45390449fa4701140f4d0\"",
+    "etag": "\"81d6b1ed246281fa2153291936387a3450ff2eaae56ed5942086d13f15980134\"",
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md"
   },
   "vansh_ng": {
@@ -52,7 +52,7 @@
     "url": "https://raw.githubusercontent.com/vanshb03/New-Grad-2027/dev/README.md"
   },
   "vansh_off": {
-    "etag": "\"4ea9308efe36f0cbce76e02e399b21a6525ed9dda834a151964801fa9416cc2a\"",
+    "etag": "\"ac4bac26c7111398705bfa0954aba609c980b4a0fbfe1893bf004129e8b3f803\"",
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/OFFSEASON_README.md"
   },
   "zshah": {
