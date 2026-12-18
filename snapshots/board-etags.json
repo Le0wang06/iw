@@ -4,7 +4,7 @@
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
-    "etag": "\"ab7fcd2c759a807cc3894fb657a399522f7530bf22e38504b970b8d5ccd55b13\"",
+    "etag": "\"2821a0143b490747accbf8c09f8fb7b550b2f92a0fd513e30cd42c2cea0c80d6\"",
     "url": "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/data/internships.json"
   },
   "aprameyak": {
@@ -16,19 +16,19 @@
     "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
   },
   "newgrad": {
-    "etag": "\"54bdd832a7ae4220dd34604830c7a6feed978e8d314c09b1cd5729d12e5a0ce4\"",
+    "etag": "\"a3a40856a135c034dcee238fe5bb1db317fea8a008ba561825b7a44919c348ab\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md"
   },
   "offseason": {
-    "etag": "\"89d4810bc6c875311b2b8e0c491cb860114fba0676a8c9a78bb0fe85bc1493ae\"",
+    "etag": "\"be3cb23c5106d06502b444a7903c08d08133e85cfd75fba48a1649fc91a17f29\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README-Off-Season.md"
   },
   "speedy_ai": {
-    "etag": "\"b9beb8c2f82675f631bd42421869ef0891f7de6020781029e4d2047eaed0cca1\"",
+    "etag": "\"9b2b5d8c9eef7fc355a500740a9c91e8343f5842917ef2e28665cf92b759d6ea\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/README.md"
   },
   "speedy_ai_ng": {
-    "etag": "\"65ba61cd7acc87eb350bb9ec68b58584ac616088a8fec0460f821abc4dce23c4\"",
+    "etag": "\"7b647b42b12584faf37ec50a54914163483287b26f9e10631d17a7b76f4f9baf\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "speedy_swe": {
@@ -40,7 +40,7 @@
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "summer": {
-    "etag": "\"f08dffde11a40170f8e21f2b0c7b96765c4cb1ad90ff6170f89fd496a5346d9e\"",
+    "etag": "\"0860d442ae60baa7bae74a1768263f6c4956270b400ad77257a5baddf726daf9\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
   },
   "vansh": {
