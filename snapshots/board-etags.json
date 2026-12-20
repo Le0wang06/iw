@@ -1,6 +1,6 @@
 {
   "ambicuity": {
-    "etag": "W/\"6b27490f-111d8cc\"",
+    "etag": "W/\"6b274910-111d8cc\"",
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
@@ -28,15 +28,15 @@
     "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/README.md"
   },
   "speedy_ai_ng": {
-    "etag": "\"f22145345d8b0efa4efc14a26593b3ac109ff842fa200fb5af6553e639c836af\"",
+    "etag": "\"d341fc35aad1274215b473dfd2f5ec2d3c217f406789b3f34597dbb3fc11a342\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "speedy_swe": {
-    "etag": "\"10e8cf07bb99e8f5142e241d91bff1453ead3fcf6e0d9330f1ac5ff0968992c6\"",
+    "etag": "\"2d0ae3050e06da4748bd36cfb6bff245cae19aead4ee6e3b145e46e722ee2a37\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md"
   },
   "speedy_swe_ng": {
-    "etag": "\"6b09219cef42f38acaeb721ba9ede3c081e6ecba15dc018b9dfeef41867e3175\"",
+    "etag": "\"fbc44a551869a98e1118f2e089dfba4ac1ba000303c22558aa1dcdfb73da3189\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "summer": {
