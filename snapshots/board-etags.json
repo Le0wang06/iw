@@ -1,6 +1,6 @@
 {
   "ambicuity": {
-    "etag": "W/\"6b27490f-111d8cc\"",
+    "etag": "W/\"6b274910-111d8cc\"",
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
@@ -44,11 +44,11 @@
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
   },
   "vansh": {
-    "etag": "\"fe35dc69a535bc74a82f52280c0229aa6c227bb504370ce99268191d6cc169ee\"",
+    "etag": "\"e0c3fb04e25cee0deacd149ff97db59d0f2455e8fdcefd5387be4e685aa01c28\"",
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md"
   },
   "vansh_ng": {
-    "etag": "\"d75b8749a97c8214b12dcefb4eda3ff5a58c30139535f26ea7d553c862f4c495\"",
+    "etag": "\"cf3e2dd24c24ac0e26e0ba99b0e88b157ec61c27c2d4d82bf63fe78cdebcada6\"",
     "url": "https://raw.githubusercontent.com/vanshb03/New-Grad-2027/dev/README.md"
   },
   "vansh_off": {
@@ -56,7 +56,7 @@
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/OFFSEASON_README.md"
   },
   "zshah": {
-    "etag": "\"6b298926-da121\"",
+    "etag": "\"6b2989a4-da121\"",
     "url": "https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/api/jobs.json"
   }
 }
