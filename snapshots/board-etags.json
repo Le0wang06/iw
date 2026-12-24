@@ -1,14 +1,14 @@
 {
   "ambicuity": {
-    "etag": "W/\"6b2c8b84-1035943\"",
+    "etag": "W/\"6b2c8b88-1035943\"",
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
-    "etag": "\"60a8d07ca7ad8f88e99e373892ed482fcbe2b98f0897fe094ee9ea21adec5adf\"",
+    "etag": "\"8e832dc10657c15bc4db4705e141b0a125860973e02eced03c30ce456e259c46\"",
     "url": "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/data/internships.json"
   },
   "aprameyak": {
-    "etag": "\"99e0d16e1c6f668df42e2911b385224d59ae5ba312d3d7c6af1e6c7e65023f25\"",
+    "etag": "\"d96b295c815f90525966fe0a760261e5fd1ec21900883e010470dcbb0fed7a0c\"",
     "url": "https://raw.githubusercontent.com/aprameyak/2027-tech-jobs/main/README.md"
   },
   "cvrve_ng": {
