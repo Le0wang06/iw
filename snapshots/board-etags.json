@@ -13,7 +13,7 @@
   },
   "cvrve_ng": {
     "etag": "\"4259fd377a126b82ee32d4eaf0b94c9833f98ade6cc5cd0308ac3fb5ed438b68\"",
-    "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
+    "url": "https://raw.githubusercontent.com/cvrve/New-Grad/main/README.md"
   },
   "newgrad": {
     "etag": "\"901d64300a91697e6e7432bb25da4c0d3f007b986685c12125904da406a74cb3\"",
@@ -44,7 +44,7 @@
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
   },
   "vansh": {
-    "etag": "\"16f10976cf8b9a38a386744a85ca55277d836ea607bdafa2a06142f2be61a7c9\"",
+    "etag": "\"74520a873e71fe0ac0f6c940473d3a909b561ee13a0c1e9d87cee40a55fde13d\"",
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md"
   },
   "vansh_ng": {
@@ -56,7 +56,7 @@
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/OFFSEASON_README.md"
   },
   "zshah": {
-    "etag": "\"6b2d92d0-d7662\"",
+    "etag": "\"6b2d92ce-d7662\"",
     "url": "https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/api/jobs.json"
   }
 }
