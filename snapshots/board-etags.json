@@ -1,10 +1,10 @@
 {
   "ambicuity": {
-    "etag": "W/\"6b2c8b84-1035943\"",
+    "etag": "W/\"6b2c8b88-1035943\"",
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
-    "etag": "\"a88f3f8b0aac2ac278d57a0ae3ad74cdaa4c55310279667b792e2f8c70c47291\"",
+    "etag": "\"86f4c70d851ed53fda235e7d1527e1156f5e42b7f5c16af7257fac87cfbd3911\"",
     "url": "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/data/internships.json"
   },
   "aprameyak": {
@@ -16,11 +16,11 @@
     "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
   },
   "newgrad": {
-    "etag": "\"6f7160f8e39db0c889b6cb0ed0db3dc6f26b78fa37783c18ca3af9dacf519e23\"",
+    "etag": "\"dd6bc27a93228354d84763f832b7324ecc21e1182bc87f3e10693195e479391a\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md"
   },
   "offseason": {
-    "etag": "\"76ea146e46fa5e5233755acf9cb97679ec85dcc17db5bc4b72da7cbaba5598ea\"",
+    "etag": "\"d41175c1c3bf3406ece047d76d6b5922d7456ce6595a8b3eb20bcbe8a9726e6d\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README-Off-Season.md"
   },
   "speedy_ai": {
