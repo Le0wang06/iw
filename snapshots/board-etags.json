@@ -1,6 +1,6 @@
 {
   "ambicuity": {
-    "etag": "W/\"6b2c8b88-1035943\"",
+    "etag": "W/\"6b2c8b84-1035943\"",
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
@@ -16,11 +16,11 @@
     "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
   },
   "newgrad": {
-    "etag": "\"68a88dde150b3f426a536a1cc30c310d3429b06fe5c140404c426135c16dafca\"",
+    "etag": "\"03469ecf905671e2bd2e75ae2560566d969dfdfc6a2dbf7c1b6b2149db73cd5e\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md"
   },
   "offseason": {
-    "etag": "\"80f5dfa362c2cc372777eced3762324466cbb19b757583495f5305e4295cda77\"",
+    "etag": "\"b02df5f565507446b756b5cfc7357e1212f78196a34a00f2d263d5dc5050375b\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README-Off-Season.md"
   },
   "speedy_ai": {
