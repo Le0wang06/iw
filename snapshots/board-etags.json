@@ -16,19 +16,19 @@
     "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
   },
   "newgrad": {
-    "etag": "\"560373525392afbf62cb5a7e66d2f42d22adb83d49a66928cba45579e7d46540\"",
+    "etag": "\"cbfaec3bbb514460c3e502f9161e565d131f743bfda8735791eaef2547afc3e5\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md"
   },
   "offseason": {
-    "etag": "\"9169d02bea08c1d770bd710500f78c177709a70e5e72d243bf3a3a1e3b80cf00\"",
+    "etag": "\"103a0a6d3e169d1c7cd1f9095b293a5481ead197fbffb21aa7e80ec49cf29fff\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README-Off-Season.md"
   },
   "speedy_ai": {
-    "etag": "\"3a2b3dee71f4fa49dc0076cdb92cd7562244bd1a7f993d98d365c04392ff1085\"",
+    "etag": "\"aca9c745ba8ae6ca2e35d7c72f413afa5ee0575b5e6cf7a011d92498f60a64f9\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/README.md"
   },
   "speedy_ai_ng": {
-    "etag": "\"45fd5ad169d9f73d467751a73e64f892ef2660ff49b5b4c271dab3b462d08d09\"",
+    "etag": "\"52a9d4ec195a2a05139a413d654b25259de84bf09d1878dabdd70aede3b36e92\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "speedy_swe": {
@@ -40,7 +40,7 @@
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "summer": {
-    "etag": "\"0e832d1f9d079e23be94321cf84001a5be389e91563e1758e0496d6681d16722\"",
+    "etag": "\"679deb880a658ae6eb0d154ade1df1e507c3052beb57f0363bf090c9be87bc5d\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
   },
   "vansh": {
@@ -56,7 +56,7 @@
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/OFFSEASON_README.md"
   },
   "zshah": {
-    "etag": "\"6b2d4c4f-d796a\"",
+    "etag": "\"6b2d4c4d-d796a\"",
     "url": "https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/api/jobs.json"
   }
 }
