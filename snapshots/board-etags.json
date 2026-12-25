@@ -4,7 +4,7 @@
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
-    "etag": "\"6b745ac0d95ff829fc7d57d59e038cbea743afc5bcae6812f8b843f09e742d42\"",
+    "etag": "\"2bc72da4a30e210ee043619c5570836a7c233bcd57c68ecbb54081894f944aa9\"",
     "url": "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/data/internships.json"
   },
   "aprameyak": {
@@ -13,7 +13,7 @@
   },
   "cvrve_ng": {
     "etag": "\"6bd09a449412f6ff0624e7833c10d5c0eaf8d239b7c86de15a9b1a3d2e4cdb5f\"",
-    "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
+    "url": "https://raw.githubusercontent.com/cvrve/New-Grad/main/README.md"
   },
   "newgrad": {
     "etag": "\"b8acdb2b12e44e013bd418e42119d3f6f55a3b1c4fef9d7a460e415c0c18bdcf\"",
