@@ -1,6 +1,6 @@
 {
   "ambicuity": {
-    "etag": "W/\"6b2c8b84-1035943\"",
+    "etag": "W/\"6b2c8b88-1035943\"",
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
@@ -16,7 +16,7 @@
     "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
   },
   "newgrad": {
-    "etag": "\"282f3d7a4cd0b6f657558c22d451a6a75e6a5a78ae0a9fba4fc33cac12692791\"",
+    "etag": "\"d2d4e2f9a0ad5187c265975080f50ded532966c179891ece5df3fcdad5b1a00d\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md"
   },
   "offseason": {
@@ -40,7 +40,7 @@
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "summer": {
-    "etag": "\"f6291aa23eb133c0960c920cceb31bdeab777f272c71c20fe5fd2f842801ba62\"",
+    "etag": "\"f63bee882ad4a34bf40185cda74d8d6d98d292f6122bae08c3a8f865dc2c814e\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
   },
   "vansh": {
