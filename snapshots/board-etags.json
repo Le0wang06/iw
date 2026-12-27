@@ -1,10 +1,10 @@
 {
   "ambicuity": {
-    "etag": "W/\"6b30e539-1327900\"",
+    "etag": "W/\"6b30e53e-1327900\"",
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
-    "etag": "\"e817cd61f0550d72818f096a13b910df91a4efe73f7e925d36485f8d67a2f02f\"",
+    "etag": "\"804e1048e8db8d03c0dcb80c76af9533803a2bda1f3d22d5e5c2a106e0b9d3c8\"",
     "url": "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/data/internships.json"
   },
   "aprameyak": {
@@ -56,7 +56,7 @@
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/OFFSEASON_README.md"
   },
   "zshah": {
-    "etag": "\"6b30e79f-d312e\"",
+    "etag": "\"6b30e7a1-d312e\"",
     "url": "https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/api/jobs.json"
   }
 }
