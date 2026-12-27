@@ -13,14 +13,14 @@
   },
   "cvrve_ng": {
     "etag": "\"82ac0373770b3e6ef7dca3ee026de530b17531410b75771372823d94185cac33\"",
-    "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
+    "url": "https://raw.githubusercontent.com/cvrve/New-Grad/main/README.md"
   },
   "newgrad": {
     "etag": "\"f53878e16af653039828cadbb544a37d33ab25cdcb88eec9de4eb7f9b1c88cd7\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md"
   },
   "offseason": {
-    "etag": "\"22a0cedbca772619bae99b562de6cd594c5c9db67014c033d10fda2210b08c93\"",
+    "etag": "\"c21846bbfc15137cadc7c3dedb5f5f7fc98e89da2aa478f34546dcd57d566e1f\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README-Off-Season.md"
   },
   "speedy_ai": {
@@ -40,7 +40,7 @@
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "summer": {
-    "etag": "\"6d9e3cd80a3bb5502810d052764848b41c2f5c42367844c52e5196258ddfd210\"",
+    "etag": "\"4dea6bc1ac14495fff2ce176836737bccf2701402b544eacde796d3acba09319\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
   },
   "vansh": {
@@ -56,7 +56,7 @@
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/OFFSEASON_README.md"
   },
   "zshah": {
-    "etag": "\"6b30e79f-d312e\"",
+    "etag": "\"6b30e7a1-d312e\"",
     "url": "https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/api/jobs.json"
   }
 }
