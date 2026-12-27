@@ -1,6 +1,6 @@
 {
   "ambicuity": {
-    "etag": "W/\"6b305153-fa3f2b\"",
+    "etag": "W/\"6b305158-fa3f2b\"",
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
@@ -13,7 +13,7 @@
   },
   "cvrve_ng": {
     "etag": "\"b102f3ed528d6c195b4aacae4d81f8a0c8f32e81c4113da5afe993d540cdbd71\"",
-    "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
+    "url": "https://raw.githubusercontent.com/cvrve/New-Grad/main/README.md"
   },
   "newgrad": {
     "etag": "\"cde34891bc5ebbf19c94742a3c56609c1d7c7a05149e98b9b2ebfc08f8125bc8\"",
