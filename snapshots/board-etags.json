@@ -13,7 +13,7 @@
   },
   "cvrve_ng": {
     "etag": "\"82ac0373770b3e6ef7dca3ee026de530b17531410b75771372823d94185cac33\"",
-    "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
+    "url": "https://raw.githubusercontent.com/cvrve/New-Grad/main/README.md"
   },
   "newgrad": {
     "etag": "\"f53878e16af653039828cadbb544a37d33ab25cdcb88eec9de4eb7f9b1c88cd7\"",
@@ -56,7 +56,7 @@
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/OFFSEASON_README.md"
   },
   "zshah": {
-    "etag": "\"6b30824c-d1845\"",
+    "etag": "\"6b30824e-d1845\"",
     "url": "https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/api/jobs.json"
   }
 }
