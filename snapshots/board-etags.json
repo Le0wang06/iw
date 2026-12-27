@@ -13,7 +13,7 @@
   },
   "cvrve_ng": {
     "etag": "\"aa02435dcac69cc38e2020a50626673a3a6ebad503bdec6472550828553a0703\"",
-    "url": "https://raw.githubusercontent.com/cvrve/New-Grad/main/README.md"
+    "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
   },
   "newgrad": {
     "etag": "\"3e31ee65095d6a6697f99043ca410032acb88e1b4e9cfc698a6489ecf10d96b7\"",
@@ -24,11 +24,11 @@
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README-Off-Season.md"
   },
   "speedy_ai": {
-    "etag": "\"06de22a9c89105071bac2fb0389e9d0a9d4d2b03a9d1e8585ede6979e15e62f8\"",
+    "etag": "\"c0083520706725602a032cb319bb3e4e727aff9dc9214f11e84ffb74855b8280\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/README.md"
   },
   "speedy_ai_ng": {
-    "etag": "\"788527434b69fc6e0045f6df904b67ef5f801b30c7fe7c1c4dbbdc5b9e618630\"",
+    "etag": "\"c1e6a244be78e8fa2e264d596f6856d38a796f5f4a1c34008124800e84f2efea\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "speedy_swe": {
@@ -36,7 +36,7 @@
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md"
   },
   "speedy_swe_ng": {
-    "etag": "\"41262b90207fe5799392bacd65d4155271df7d925d8d5deb000f01ca8338237a\"",
+    "etag": "\"2c4054913e62e3dde18e78ca87915531ee55b791b597dc58314c44eaf0788c3a\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "summer": {
