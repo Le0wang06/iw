@@ -16,11 +16,11 @@
     "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
   },
   "newgrad": {
-    "etag": "\"9ab5ec7a7052b69526e82c0f43d55bf42d67cd34f2f3a7ceb3af7a944baaf05f\"",
+    "etag": "\"dfc494e5f7af42bc0cf05699ab63139df783b1dfa6b43bd5bd569b0e98311413\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md"
   },
   "offseason": {
-    "etag": "\"b823fe801c925cbc5bee23ce8ce065e4dab18372b7550a166a3e87c0c888d66e\"",
+    "etag": "\"988d7a3ef61752bec9af27617e00d7243ff5562c505d1b206605f42784e4e83d\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README-Off-Season.md"
   },
   "speedy_ai": {
@@ -56,7 +56,7 @@
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/OFFSEASON_README.md"
   },
   "zshah": {
-    "etag": "\"6b3233b1-d162c\"",
+    "etag": "\"6b3233af-d162c\"",
     "url": "https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/api/jobs.json"
   }
 }
