@@ -4,7 +4,7 @@
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
-    "etag": "\"6ef159f584025cae5314baa634e9e2d035be5eecf04a15f6d1b736a6afeada25\"",
+    "etag": "\"bce5b29610229114293740d581a2130ea34938d67eda2777c8b46c9a731af98f\"",
     "url": "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/data/internships.json"
   },
   "aprameyak": {
@@ -36,7 +36,7 @@
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md"
   },
   "speedy_swe_ng": {
-    "etag": "\"556614e3ca8a4655e05b46e89c835a8ab2e530a6144b0794b3329b5d0d3547cb\"",
+    "etag": "\"91ac1ac74b7778996dd60a8e2c7d4c04672280436a8c14dcd5c6f59fac74f3d9\"",
     "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md"
   },
   "summer": {
@@ -44,7 +44,7 @@
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
   },
   "vansh": {
-    "etag": "\"edbc8afa2e48d7ca46a414bd205b4245aac5108c038a50fc5c9d4dc4bc7caa81\"",
+    "etag": "\"7c73df83abad560a0b7d5e3590a2e7091c8cb4f696c7e2c699c9c00136603bba\"",
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md"
   },
   "vansh_ng": {
