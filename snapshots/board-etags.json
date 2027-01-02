@@ -4,7 +4,7 @@
     "url": "https://ambicuity.github.io/New-Grad-Jobs/jobs.json"
   },
   "applyguy": {
-    "etag": "\"fbea7326f7269d71a767935a8fbafa270c652efcbd15b7b324f492d42aef0b20\"",
+    "etag": "\"f7e85c5310692d9af9da87a8e2f5c6e59811db4b444f7326f083134308849bb0\"",
     "url": "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/data/internships.json"
   },
   "aprameyak": {
@@ -16,11 +16,11 @@
     "url": "https://raw.githubusercontent.com/cvrve/New-Grad/dev/README.md"
   },
   "newgrad": {
-    "etag": "\"94fa240d4fa5207f0c23c217a2eea17f30fbfac89af5a120a5489b7d4776c5fc\"",
+    "etag": "\"66fa0f0f71f7ed5fb0fe57fa29e135ab78d826d9657fa72c3ba8a5c39e02e1a8\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md"
   },
   "offseason": {
-    "etag": "\"12f58756b1971050ae644bda32b579b826f6e3c6a5f0e1db342a6e44956f769e\"",
+    "etag": "\"05a8cfbf7a250e71357b28461eab43a5d99f6370f87371d139c9923a5761df1f\"",
     "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README-Off-Season.md"
   },
   "speedy_ai": {
@@ -56,7 +56,7 @@
     "url": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/OFFSEASON_README.md"
   },
   "zshah": {
-    "etag": "\"6b3898c2-ce55f\"",
+    "etag": "\"6b3898c0-ce55f\"",
     "url": "https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/api/jobs.json"
   }
 }
